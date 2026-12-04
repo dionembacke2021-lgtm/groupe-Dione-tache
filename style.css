@@ -56,3 +56,6 @@ h1 {
     color: #555;
     font-size: 14px;
 }
+#btn-ajouter:hover {
+    background: #1b5e20;
+}
